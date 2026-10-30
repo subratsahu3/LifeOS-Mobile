@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "LifeOS",
+    "slug": "lifeos-mobile",
+    "scheme": "lifeos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.subratsahu.lifeos" },
+    "android": { "package": "com.subratsahu.lifeos", "adaptiveIcon": { "backgroundColor": "#090D18" } },
+    "plugins": ["expo-router", "expo-sqlite"]
+  }
+}
